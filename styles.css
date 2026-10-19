@@ -18,6 +18,9 @@
 
 html {
   scroll-behavior: smooth;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden; /* Evita desplazamiento lateral en iPhone/iOS */
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -26,6 +29,7 @@ html {
   }
 }
 
+/* Selector universal corregido */
 * {
   margin: 0;
   padding: 0;
@@ -37,13 +41,18 @@ body {
   color: var(--text-dark);
   background-color: var(--text-white);
   line-height: 1.6;
-  overflow-x: hidden;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden; /* Seguridad extra para Safari en iOS */
+  position: relative;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
 section {
   scroll-margin-top: var(--scroll-offset-desktop);
+  max-width: 100%;
+  overflow: hidden;
 }
 
 .container {
@@ -75,6 +84,7 @@ header {
   top: 0;
   z-index: 100;
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+  width: 100%;
 }
 
 .nav-container {
@@ -126,6 +136,7 @@ header {
   color: var(--text-white);
   text-align: center;
   padding: 120px 20px;
+  width: 100%;
 }
 
 .hero h2 {
@@ -211,13 +222,13 @@ header {
 
 .grid-2 {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 30px;
 }
 
 .cards-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   gap: 25px;
 }
 
@@ -251,7 +262,7 @@ header {
    ========================================== */
 .gallery-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 20px;
 }
 
@@ -288,7 +299,7 @@ header {
 
 .video-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 20px;
 }
 
@@ -322,6 +333,7 @@ header {
 .contact-form input, 
 .contact-form textarea {
   width: 100%;
+  max-width: 100%;
   padding: 12px 15px;
   margin-bottom: 15px;
   border: 1px solid #cccccc;
@@ -344,6 +356,7 @@ footer {
   text-align: center;
   padding: 25px 0;
   font-size: 0.95rem;
+  width: 100%;
 }
 
 footer p {
@@ -357,9 +370,9 @@ footer p {
 .whatsapp-float,
 .btn-messenger {
   position: fixed;
-  right: 25px;
-  width: 60px;
-  height: 60px;
+  right: 20px;
+  width: 55px;
+  height: 55px;
   border-radius: 50%;
   text-align: center;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
@@ -372,7 +385,7 @@ footer p {
 }
 
 .whatsapp-float {
-  bottom: 25px;
+  bottom: 20px;
   background-color: #25d366;
   color: #ffffff;
 }
@@ -384,12 +397,12 @@ footer p {
 }
 
 .whatsapp-float svg {
-  width: 32px;
-  height: 32px;
+  width: 30px;
+  height: 30px;
 }
 
 .btn-messenger {
-  bottom: 95px;
+  bottom: 85px;
   background-color: #0084ff;
   color: #ffffff;
 }
@@ -401,8 +414,8 @@ footer p {
 }
 
 .btn-messenger svg {
-  width: 30px;
-  height: 30px;
+  width: 28px;
+  height: 28px;
 }
 
 /* ==========================================
@@ -596,23 +609,23 @@ footer p {
 
   .whatsapp-float,
   .btn-messenger {
-    width: 52px;
-    height: 52px;
-    right: 20px;
+    width: 50px;
+    height: 50px;
+    right: 15px;
   }
 
   .whatsapp-float {
-    bottom: 20px;
+    bottom: 15px;
   }
 
   .btn-messenger {
-    bottom: 82px;
+    bottom: 75px;
   }
 
   .whatsapp-float svg,
   .btn-messenger svg {
-    width: 26px;
-    height: 26px;
+    width: 25px;
+    height: 25px;
   }
 
   footer, .footer {
