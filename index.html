@@ -13,8 +13,8 @@
     <link rel="icon" href="img/logoineb.webp" type="image/webp">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=2">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Poppins:wght@800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T9GWM8PD" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -30,30 +30,43 @@
             <a href="#oferta">Niveles y apoyo</a>
             <a href="#galeria">Galería</a>
             <a href="#donaciones">Donaciones</a>
-            <a href="#contacto" class="pill">Inscripciones</a>
+            <a href="#contacto" class="btn white nav-cta">Inscripciones</a>
         </nav>
     </header>
 
     <main>
         <section id="inicio" class="hero">
-            <h1>Formando líderes del futuro</h1>
-            <p class="lede">Educación de calidad, valores y excelencia académica al servicio de nuestra comunidad.</p>
-            <a href="#contacto" class="pill">Formulario de inscripción</a>
-            <div class="hero-photos">
-                <img class="side left" src="img/banda2.webp" alt="Banda escolar del instituto" width="1600" height="1200">
-                <img class="front" src="img/portada2.webp" alt="Edificio del INEB Centro Cajolá" width="1050" height="1400">
-                <img class="side right" src="img/deporte.webp" alt="Equipo deportivo de estudiantes" width="1600" height="1200">
+            <svg class="hills" viewBox="0 0 1440 420" preserveAspectRatio="none" aria-hidden="true">
+                <path fill="#1b1e5c" d="M0 250 C120 190 210 150 330 190 C430 100 520 40 610 110 C700 180 760 200 850 150 C960 80 1050 120 1150 180 C1260 140 1350 150 1440 200 V420 H0Z"/>
+                <path fill="#15174a" d="M0 310 C160 250 290 270 420 300 C560 220 690 240 820 290 C980 230 1140 230 1260 280 C1340 260 1400 270 1440 280 V420 H0Z"/>
+                <path fill="#0e0f2d" d="M0 380 C200 330 380 350 560 370 C780 330 1000 340 1180 372 C1300 350 1380 352 1440 360 V420 H0Z"/>
+            </svg>
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <h1>Formando líderes del futuro</h1>
+                    <p>Educación de calidad, valores y excelencia académica al servicio de nuestra comunidad.</p>
+                    <div class="actions">
+                        <a href="#contacto" class="btn">Formulario de inscripción</a>
+                        <a href="https://wa.me/50249855548?text=Hola,%20quisiera%20más%20información%20sobre%20las%20inscripciones%20en%20el%20INEB%20Centro%20Cajolá." class="btn white" target="_blank" rel="noopener noreferrer">Escribir por WhatsApp</a>
+                    </div>
+                </div>
+                <div class="scene">
+                    <img class="building" src="img/portada2.webp" alt="Edificio del INEB Centro Cajolá" width="1050" height="1400">
+                    <img class="band" src="img/banda2.webp" alt="Banda escolar del instituto" width="1280" height="960">
+                    <img class="prop escudo" src="img/escudo.webp" alt="Escudo del INEB Cajolá" width="640" height="578">
+                    <img class="prop balon" src="img/balon.webp" alt="" width="343" height="312">
+                </div>
             </div>
         </section>
 
         <section id="nosotros" class="section container">
-            <h2>Sobre nuestro instituto</h2>
-            <div class="statements">
+            <div class="stage magenta">
+                <img class="prop paloma" src="img/paloma.webp" alt="" width="360" height="400">
+                <img class="shot" src="img/maestros.webp" alt="Catedráticos del instituto" width="1600" height="1200" loading="lazy">
                 <div>
+                    <h2>Sobre nuestro instituto</h2>
                     <h3>Nuestra misión</h3>
                     <p>Brindar una educación integral de alta calidad que potencie el desarrollo académico, humano y tecnológico de nuestros estudiantes.</p>
-                </div>
-                <div>
                     <h3>Nuestra visión</h3>
                     <p>Ser una institución educativa referente en innovación pedagógica, reconocida por la excelencia de sus egresados.</p>
                 </div>
@@ -61,50 +74,37 @@
         </section>
 
         <section id="oferta" class="section container">
-            <h2>Niveles académicos</h2>
+            <h2 class="center">Niveles académicos</h2>
             <div class="levels">
-                <article class="card level">
-                    <svg class="ring ring-1" viewBox="0 0 120 120" aria-hidden="true">
-                        <circle cx="60" cy="60" r="52" pathLength="3"/>
-                        <circle class="arc" cx="60" cy="60" r="52" pathLength="3" stroke-dasharray="1 2"/>
-                        <text x="60" y="61">1.º</text>
-                    </svg>
-                    <h3>Primero Básico</h3>
-                    <p>Formación académica sólida con orientación en ciencias, tecnología y humanidades.</p>
-                </article>
-                <article class="card level">
-                    <svg class="ring ring-2" viewBox="0 0 120 120" aria-hidden="true">
-                        <circle cx="60" cy="60" r="52" pathLength="3"/>
-                        <circle class="arc" cx="60" cy="60" r="52" pathLength="3" stroke-dasharray="2 1"/>
-                        <text x="60" y="61">2.º</text>
-                    </svg>
-                    <h3>Segundo Básico</h3>
-                    <p>Formación académica orientada al desarrollo de conocimientos, habilidades y competencias, fortaleciendo el aprendizaje integral de los estudiantes.</p>
-                </article>
-                <article class="card level">
-                    <svg class="ring ring-3" viewBox="0 0 120 120" aria-hidden="true">
-                        <circle cx="60" cy="60" r="52" pathLength="3"/>
-                        <circle class="arc" cx="60" cy="60" r="52" pathLength="3" stroke-dasharray="3 0"/>
-                        <text x="60" y="61">3.º</text>
-                    </svg>
-                    <h3>Tercero Básico</h3>
-                    <p>Formación enfocada en la preparación pre-diversificada, fortaleciendo el pensamiento crítico y la toma de decisiones.</p>
-                </article>
+                <article class="l1"><span aria-hidden="true">1.º</span><h3>Primero Básico</h3>
+                    <p>Formación académica sólida con orientación en ciencias, tecnología y humanidades.</p></article>
+                <article class="l2"><span aria-hidden="true">2.º</span><h3>Segundo Básico</h3>
+                    <p>Formación académica orientada al desarrollo de conocimientos, habilidades y competencias, fortaleciendo el aprendizaje integral de los estudiantes.</p></article>
+                <article class="l3"><span aria-hidden="true">3.º</span><h3>Tercero Básico</h3>
+                    <p>Formación enfocada en la preparación pre-diversificada, fortaleciendo el pensamiento crítico y la toma de decisiones.</p></article>
             </div>
         </section>
 
-        <section class="section container support">
-            <h2>Apoyo académico</h2>
-            <dl>
-                <div><dt>Becas Mides</dt><dd>Apoyo e incentivos dirigidos a la permanencia y desarrollo educativo de nuestros estudiantes.</dd></div>
-                <div><dt>Bolsas de Alimentación</dt><dd>Programa de apoyo nutricional que contribuye al bienestar físico y rendimiento escolar de los alumnos.</dd></div>
-                <div><dt>Becas Inglés</dt><dd>Oportunidades de capacitación en el idioma inglés para fortalecer las competencias globales de los jóvenes.</dd></div>
-                <div><dt>Útiles Escolares</dt><dd>Dotación de materiales y recursos de estudio para apoyar el proceso de aprendizaje continuo.</dd></div>
-            </dl>
+        <section class="section container">
+            <div class="stage green flip">
+                <img class="prop libro" src="img/libro.webp" alt="" width="553" height="259">
+                <img class="shot" src="img/laboratorio.webp" alt="Estudiantes en el laboratorio de computación" width="1050" height="1400" loading="lazy">
+                <div>
+                    <h2>Apoyo académico</h2>
+                    <h3>Becas Mides</h3>
+                    <p>Apoyo e incentivos dirigidos a la permanencia y desarrollo educativo de nuestros estudiantes.</p>
+                    <h3>Bolsas de Alimentación</h3>
+                    <p>Programa de apoyo nutricional que contribuye al bienestar físico y rendimiento escolar de los alumnos.</p>
+                    <h3>Becas Inglés</h3>
+                    <p>Oportunidades de capacitación en el idioma inglés para fortalecer las competencias globales de los jóvenes.</p>
+                    <h3>Útiles Escolares</h3>
+                    <p>Dotación de materiales y recursos de estudio para apoyar el proceso de aprendizaje continuo.</p>
+                </div>
+            </div>
         </section>
 
         <section id="galeria" class="section">
-            <h2 class="container">Momentos INEB</h2>
+            <h2 class="container center">Momentos INEB</h2>
             <ul class="strip" tabindex="0" aria-label="Galería de fotos">
                 <li>
                     <button type="button" class="photo" data-caption="Presentación Banda Escolar">
@@ -173,10 +173,11 @@
         </section>
 
         <section id="donaciones" class="section container">
-            <h2>Apoya a nuestra comunidad educativa</h2>
+            <h2 class="center">Apoya a nuestra comunidad educativa</h2>
             <p class="lede">Tu contribución impulsa el futuro de nuestros jóvenes. Aceptamos apoyo en especie, aportes en línea y donaciones para el equipamiento y mantenimiento del INEB Centro Cajolá.</p>
             <div class="donate">
-                <article class="card">
+                <article class="especie">
+                    <img class="prop computadora" src="img/computadora.webp" alt="" width="378" height="336">
                     <h3>Donaciones en especie</h3>
                     <p>Puedes colaborar directamente entregando materiales en nuestras instalaciones:</p>
                     <ul>
@@ -185,9 +186,9 @@
                         <li>Material deportivo e instrumentos musicales.</li>
                         <li>Pintura y herramientas de mantenimiento.</li>
                     </ul>
-                    <a class="pill" href="https://wa.me/50249855548?text=Hola,%20quisiera%20coordinar%20una%20donaci%C3%B3n%20para%20el%20INEB%20Centro%20Cajol%C3%A1." target="_blank" rel="noopener noreferrer">Coordinar donación por WhatsApp</a>
+                    <a class="btn white" href="https://wa.me/50249855548?text=Hola,%20quisiera%20coordinar%20una%20donaci%C3%B3n%20para%20el%20INEB%20Centro%20Cajol%C3%A1." target="_blank" rel="noopener noreferrer">Coordinar donación por WhatsApp</a>
                 </article>
-                <article class="card">
+                <article class="economico">
                     <h3>Apoyo económico directo</h3>
                     <p>Si deseas realizar un depósito o transferencia institucional para proyectos del instituto:</p>
                     <dl>
@@ -195,7 +196,7 @@
                         <div><dt>Banco</dt><dd>Banrural / Banco de Desarrollo</dd></div>
                         <div><dt>Número de cuenta</dt><dd>Contactar a la dirección para la cuenta oficial.</dd></div>
                     </dl>
-                    <a class="pill" href="https://www.paypal.com/donate?hosted_button_id=XCAGC4VF4CM9Q" target="_blank" rel="noopener noreferrer">Donar con PayPal o tarjeta</a>
+                    <a class="btn" href="https://www.paypal.com/donate?hosted_button_id=XCAGC4VF4CM9Q" target="_blank" rel="noopener noreferrer">Donar con PayPal o tarjeta</a>
                 </article>
             </div>
         </section>
@@ -240,17 +241,29 @@
                         <textarea name="Lugar_donde_vive" rows="3" required></textarea></label>
                 </fieldset>
                 <p class="note"><strong>Nota:</strong> los expedientes se reciben de forma física en las instalaciones del centro educativo INEB Centro Cajolá.</p>
-                <button type="submit" id="btnEnviar" class="pill">Inscribirse</button>
+                <button type="submit" id="btnEnviar" class="btn">Inscribirse</button>
                 <p id="mensajeEstado" role="status"></p>
             </form>
         </section>
     </main>
 
-    <footer class="container">
-        <img src="img/logoineb.webp" alt="" width="72" height="72" loading="lazy">
-        <div>
-            <p>&copy; 2026 INEB Centro Cajolá. Todos los derechos reservados.</p>
-            <p>Administrador y desarrollador web: Nelson Danilo Pérez Díaz</p>
+    <footer>
+        <div class="container foot">
+            <div class="foot-brand">
+                <img src="img/escudo.webp" alt="" width="640" height="578" loading="lazy">
+                <p>INEB Centro Cajolá</p>
+            </div>
+            <nav aria-label="Pie de página">
+                <a href="#nosotros">Nosotros</a>
+                <a href="#oferta">Niveles y apoyo</a>
+                <a href="#galeria">Galería</a>
+                <a href="#donaciones">Donaciones</a>
+                <a href="#contacto">Inscripciones</a>
+            </nav>
+            <div class="legal">
+                <p>&copy; 2026 INEB Centro Cajolá. Todos los derechos reservados.</p>
+                <p>Administrador y desarrollador web: Nelson Danilo Pérez Díaz</p>
+            </div>
         </div>
     </footer>
 
@@ -266,7 +279,7 @@
     <dialog id="lightbox" aria-label="Foto ampliada">
         <img alt="">
         <p></p>
-        <button type="button" class="pill">Cerrar</button>
+        <button type="button" class="btn white">Cerrar</button>
     </dialog>
 
     <script>
