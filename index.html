@@ -14,7 +14,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=2">
+    <link rel="stylesheet" href="styles.css?v=4">
 </head>
 <body>
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T9GWM8PD" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -39,68 +39,60 @@
             <h1>Formando líderes del futuro</h1>
             <p class="lede">Educación de calidad, valores y excelencia académica al servicio de nuestra comunidad.</p>
             <a href="#contacto" class="pill">Formulario de inscripción</a>
-            <div class="hero-photos">
-                <img class="side left" src="img/banda2.webp" alt="Banda escolar del instituto" width="1600" height="1200">
-                <img class="front" src="img/portada2.webp" alt="Edificio del INEB Centro Cajolá" width="1050" height="1400">
-                <img class="side right" src="img/deporte.webp" alt="Equipo deportivo de estudiantes" width="1600" height="1200">
+            <div class="devices">
+                <div class="phone back"><img src="img/reina.webp" alt="Actividad cultural del instituto" width="1050" height="1400"></div>
+                <div class="phone main">
+                    <div class="screen" aria-hidden="true">
+                        <p class="app"><img src="img/logoineb.webp" alt="" width="192" height="192">INEB Centro Cajolá</p>
+                        <img class="cover" src="img/portada2.webp" alt="" width="1050" height="1400">
+                        <p class="tile"><b>Niveles</b><span><i>1.º</i><i>2.º</i><i>3.º</i></span></p>
+                        <p class="tile"><b>Inscripciones</b><span>Expedientes en físico</span></p>
+                    </div>
+                </div>
+                <div class="watch">
+                    <svg viewBox="0 0 200 200" role="img" aria-label="Horario de atención: lunes a viernes de 13:00 a 18:00">
+                        <circle cx="100" cy="100" r="84" pathLength="12"/>
+                        <circle class="arc" cx="100" cy="100" r="84" pathLength="12" stroke-dasharray="5 7" transform="rotate(-60 100 100)"/>
+                        <text x="100" y="76" class="small">Atención</text>
+                        <text x="100" y="105">13–18 h</text>
+                        <text x="100" y="131" class="small">Lun. a vie.</text>
+                    </svg>
+                </div>
             </div>
         </section>
 
-        <section id="nosotros" class="section container">
-            <h2>Sobre nuestro instituto</h2>
-            <div class="statements">
-                <div>
-                    <h3>Nuestra misión</h3>
-                    <p>Brindar una educación integral de alta calidad que potencie el desarrollo académico, humano y tecnológico de nuestros estudiantes.</p>
-                </div>
-                <div>
-                    <h3>Nuestra visión</h3>
-                    <p>Ser una institución educativa referente en innovación pedagógica, reconocida por la excelencia de sus egresados.</p>
-                </div>
-            </div>
+        <section id="nosotros" class="section container about">
+            <h2 class="label">Sobre nuestro instituto</h2>
+            <h3>Nuestra misión</h3>
+            <p>Brindar una educación integral de alta calidad que potencie el desarrollo académico, humano y tecnológico de nuestros estudiantes.</p>
+            <img src="img/maestros.webp" alt="Catedráticos del instituto" width="1600" height="1200" loading="lazy">
+            <h3>Nuestra visión</h3>
+            <p>Ser una institución educativa referente en innovación pedagógica, reconocida por la excelencia de sus egresados.</p>
         </section>
 
         <section id="oferta" class="section container">
-            <h2>Niveles académicos</h2>
-            <div class="levels">
-                <article class="card level">
-                    <svg class="ring ring-1" viewBox="0 0 120 120" aria-hidden="true">
-                        <circle cx="60" cy="60" r="52" pathLength="3"/>
-                        <circle class="arc" cx="60" cy="60" r="52" pathLength="3" stroke-dasharray="1 2"/>
-                        <text x="60" y="61">1.º</text>
-                    </svg>
-                    <h3>Primero Básico</h3>
-                    <p>Formación académica sólida con orientación en ciencias, tecnología y humanidades.</p>
-                </article>
-                <article class="card level">
-                    <svg class="ring ring-2" viewBox="0 0 120 120" aria-hidden="true">
-                        <circle cx="60" cy="60" r="52" pathLength="3"/>
-                        <circle class="arc" cx="60" cy="60" r="52" pathLength="3" stroke-dasharray="2 1"/>
-                        <text x="60" y="61">2.º</text>
-                    </svg>
-                    <h3>Segundo Básico</h3>
-                    <p>Formación académica orientada al desarrollo de conocimientos, habilidades y competencias, fortaleciendo el aprendizaje integral de los estudiantes.</p>
-                </article>
-                <article class="card level">
-                    <svg class="ring ring-3" viewBox="0 0 120 120" aria-hidden="true">
-                        <circle cx="60" cy="60" r="52" pathLength="3"/>
-                        <circle class="arc" cx="60" cy="60" r="52" pathLength="3" stroke-dasharray="3 0"/>
-                        <text x="60" y="61">3.º</text>
-                    </svg>
-                    <h3>Tercero Básico</h3>
-                    <p>Formación enfocada en la preparación pre-diversificada, fortaleciendo el pensamiento crítico y la toma de decisiones.</p>
-                </article>
+            <div class="card levels">
+                <svg class="rings" viewBox="0 0 300 300" aria-hidden="true"><circle cx="150" cy="150" r="132" pathLength="3"/><circle class="arc a" cx="150" cy="150" r="132" pathLength="3" stroke-dasharray="1 2"/><circle cx="150" cy="150" r="100" pathLength="3"/><circle class="arc b" cx="150" cy="150" r="100" pathLength="3" stroke-dasharray="2 1"/><circle cx="150" cy="150" r="68" pathLength="3"/><circle class="arc c" cx="150" cy="150" r="68" pathLength="3" stroke-dasharray="3 0"/></svg>
+                <div>
+                    <h2>Niveles académicos</h2>
+                    <ol>
+                        <li class="a"><h3>Primero Básico</h3><p>Formación académica sólida con orientación en ciencias, tecnología y humanidades.</p></li>
+                        <li class="b"><h3>Segundo Básico</h3><p>Formación académica orientada al desarrollo de conocimientos, habilidades y competencias, fortaleciendo el aprendizaje integral de los estudiantes.</p></li>
+                        <li class="c"><h3>Tercero Básico</h3><p>Formación enfocada en la preparación pre-diversificada, fortaleciendo el pensamiento crítico y la toma de decisiones.</p></li>
+                    </ol>
+                </div>
             </div>
         </section>
 
-        <section class="section container support">
+        <section class="section container">
             <h2>Apoyo académico</h2>
-            <dl>
-                <div><dt>Becas Mides</dt><dd>Apoyo e incentivos dirigidos a la permanencia y desarrollo educativo de nuestros estudiantes.</dd></div>
-                <div><dt>Bolsas de Alimentación</dt><dd>Programa de apoyo nutricional que contribuye al bienestar físico y rendimiento escolar de los alumnos.</dd></div>
-                <div><dt>Becas Inglés</dt><dd>Oportunidades de capacitación en el idioma inglés para fortalecer las competencias globales de los jóvenes.</dd></div>
-                <div><dt>Útiles Escolares</dt><dd>Dotación de materiales y recursos de estudio para apoyar el proceso de aprendizaje continuo.</dd></div>
-            </dl>
+            <div class="bento">
+                <article class="card"><h3>Becas Mides</h3><p>Apoyo e incentivos dirigidos a la permanencia y desarrollo educativo de nuestros estudiantes.</p></article>
+                <article class="card"><h3>Bolsas de Alimentación</h3><p>Programa de apoyo nutricional que contribuye al bienestar físico y rendimiento escolar de los alumnos.</p></article>
+                <img class="tall" src="img/laboratorio.webp" alt="Estudiantes en el laboratorio de computación" width="1050" height="1400" loading="lazy">
+                <article class="card"><h3>Becas Inglés</h3><p>Oportunidades de capacitación en el idioma inglés para fortalecer las competencias globales de los jóvenes.</p></article>
+                <article class="card"><h3>Útiles Escolares</h3><p>Dotación de materiales y recursos de estudio para apoyar el proceso de aprendizaje continuo.</p></article>
+            </div>
         </section>
 
         <section id="galeria" class="section">
@@ -187,15 +179,21 @@
                     </ul>
                     <a class="pill" href="https://wa.me/50249855548?text=Hola,%20quisiera%20coordinar%20una%20donaci%C3%B3n%20para%20el%20INEB%20Centro%20Cajol%C3%A1." target="_blank" rel="noopener noreferrer">Coordinar donación por WhatsApp</a>
                 </article>
-                <article class="card">
-                    <h3>Apoyo económico directo</h3>
+                <article class="dark">
+                    <div class="qr">
+                        <img src="img/qr-donar.svg" alt="Código QR para donar con PayPal" width="160" height="160" loading="lazy">
+                        <div>
+                            <h3>Apoyo económico directo</h3>
+                            <p>Escanea el código con tu celular o usa el botón.</p>
+                        </div>
+                    </div>
+                    <a class="pill light" href="https://www.paypal.com/donate?hosted_button_id=XCAGC4VF4CM9Q" target="_blank" rel="noopener noreferrer">Donar con PayPal o tarjeta</a>
                     <p>Si deseas realizar un depósito o transferencia institucional para proyectos del instituto:</p>
                     <dl>
                         <div><dt>Titular de la cuenta</dt><dd>INEB Centro Cajolá / Comité Escolar</dd></div>
                         <div><dt>Banco</dt><dd>Banrural / Banco de Desarrollo</dd></div>
                         <div><dt>Número de cuenta</dt><dd>Contactar a la dirección para la cuenta oficial.</dd></div>
                     </dl>
-                    <a class="pill" href="https://www.paypal.com/donate?hosted_button_id=XCAGC4VF4CM9Q" target="_blank" rel="noopener noreferrer">Donar con PayPal o tarjeta</a>
                 </article>
             </div>
         </section>
