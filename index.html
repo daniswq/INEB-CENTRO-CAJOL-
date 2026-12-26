@@ -1,348 +1,368 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
     <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
     new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
     j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
     })(window,document,'script','dataLayer','GTM-T9GWM8PD');</script>
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>INEB CENTRO CAJOLÁ | Bienvenidos</title>
-    <meta name="description" content="Educación de calidad, valores y excelencia académica al servicio de nuestra comunidad.">
-    <link rel="icon" href="img/logoineb.webp" type="image/webp">
+    <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=2">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        @media (max-width: 768px) {
+            footer, .footer {
+                text-align: left !important;
+                padding-left: 20px !important;
+                padding-right: 90px !important; /* Espacio libre a la derecha para los botones flotantes */
+                padding-bottom: 30px !important;
+            }
+            footer p, .footer p {
+                text-align: left !important;
+            }
+        }
+    </style>
 </head>
 <body>
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T9GWM8PD" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
-    <header class="nav">
-        <a class="brand" href="#inicio">
-            <img src="img/logoineb.webp" alt="" width="48" height="48">
-            INEB Centro Cajolá
-        </a>
-        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu">Menú</button>
-        <nav id="menu" aria-label="Principal">
-            <a href="#nosotros">Nosotros</a>
-            <a href="#oferta">Niveles y apoyo</a>
-            <a href="#galeria">Galería</a>
-            <a href="#donaciones">Donaciones</a>
-            <a href="#contacto" class="pill">Inscripciones</a>
-        </nav>
+    <header>
+        <div class="container nav-container">
+            <div class="logo" style="display: flex; align-items: center; gap: 20px;">
+                <img src="logoineb.png" alt="Logo INEB Centro Cajolá" style="height: 90px; width: auto; object-fit: contain;">
+                <h1>INEB <span>CENTRO CAJOLÁ</span></h1>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#oferta">Niveles y Apoyo</a></li>
+                    <li><a href="#galeria">Galería</a></li>
+                    <li><a href="#donaciones">Donaciones</a></li>
+                    <li><a href="#contacto">Inscripciones</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <main>
-        <section id="inicio" class="hero">
-            <h1>Formando líderes del futuro</h1>
-            <p class="lede">Educación de calidad, valores y excelencia académica al servicio de nuestra comunidad.</p>
-            <a href="#contacto" class="pill">Formulario de inscripción</a>
-            <div class="hero-photos">
-                <img class="side left" src="img/banda2.webp" alt="Banda escolar del instituto" width="1600" height="1200">
-                <img class="front" src="img/portada2.webp" alt="Edificio del INEB Centro Cajolá" width="1050" height="1400">
-                <img class="side right" src="img/deporte.webp" alt="Equipo deportivo de estudiantes" width="1600" height="1200">
-            </div>
-        </section>
+   <!-- Sección de Bienvenida (Hero) con Foto de Fondo y botón único -->
+    <section id="inicio" class="hero">
+        <div class="hero-content container">
+            <h2>INEB Formando líderes del futuro</h2>
+            <p>Educación de calidad, valores y excelencia académica al servicio de nuestra comunidad.</p>
+            <a href="#contacto" class="btn">Formulario de Inscripción</a>
+        </div>
+    </section>
 
-        <section id="nosotros" class="section container">
-            <h2>Sobre nuestro instituto</h2>
-            <div class="statements">
-                <div>
-                    <h3>Nuestra misión</h3>
-                    <p>Brindar una educación integral de alta calidad que potencie el desarrollo académico, humano y tecnológico de nuestros estudiantes.</p>
-                </div>
-                <div>
-                    <h3>Nuestra visión</h3>
-                    <p>Ser una institución educativa referente en innovación pedagógica, reconocida por la excelencia de sus egresados.</p>
-                </div>
+    <section id="nosotros" class="section container">
+        <h2>Sobre Nuestro Instituto</h2>
+        <div class="grid-2">
+            <div>
+                <h3>Nuestra Misión</h3>
+                <p>Brindar una educación integral de alta calidad que potencie el desarrollo académico, humano y tecnológico de nuestros estudiantes.</p>
             </div>
-        </section>
+            <div>
+                <h3>Nuestra Visión</h3>
+                <p>Ser una institución educativa referente en innovación pedagógica, reconocida por la excelencia de sus egresados.</p>
+            </div>
+        </div>
+    </section>
 
-        <section id="oferta" class="section container">
-            <h2>Niveles académicos</h2>
-            <div class="levels">
-                <article class="card level">
-                    <svg class="ring ring-1" viewBox="0 0 120 120" aria-hidden="true">
-                        <circle cx="60" cy="60" r="52" pathLength="3"/>
-                        <circle class="arc" cx="60" cy="60" r="52" pathLength="3" stroke-dasharray="1 2"/>
-                        <text x="60" y="61">1.º</text>
-                    </svg>
+    <section id="oferta" class="section bg-light">
+        <div class="container">
+            
+            <h2>Niveles Académicos</h2>
+            <div class="cards-grid">
+                <div class="card">
                     <h3>Primero Básico</h3>
                     <p>Formación académica sólida con orientación en ciencias, tecnología y humanidades.</p>
-                </article>
-                <article class="card level">
-                    <svg class="ring ring-2" viewBox="0 0 120 120" aria-hidden="true">
-                        <circle cx="60" cy="60" r="52" pathLength="3"/>
-                        <circle class="arc" cx="60" cy="60" r="52" pathLength="3" stroke-dasharray="2 1"/>
-                        <text x="60" y="61">2.º</text>
-                    </svg>
+                </div>
+                <div class="card">
                     <h3>Segundo Básico</h3>
                     <p>Formación académica orientada al desarrollo de conocimientos, habilidades y competencias, fortaleciendo el aprendizaje integral de los estudiantes.</p>
-                </article>
-                <article class="card level">
-                    <svg class="ring ring-3" viewBox="0 0 120 120" aria-hidden="true">
-                        <circle cx="60" cy="60" r="52" pathLength="3"/>
-                        <circle class="arc" cx="60" cy="60" r="52" pathLength="3" stroke-dasharray="3 0"/>
-                        <text x="60" y="61">3.º</text>
-                    </svg>
+                </div>
+                <div class="card">
                     <h3>Tercero Básico</h3>
                     <p>Formación enfocada en la preparación pre-diversificada, fortaleciendo el pensamiento crítico y la toma de decisiones.</p>
-                </article>
+                </div>
             </div>
-        </section>
 
-        <section class="section container support">
-            <h2>Apoyo académico</h2>
-            <dl>
-                <div><dt>Becas Mides</dt><dd>Apoyo e incentivos dirigidos a la permanencia y desarrollo educativo de nuestros estudiantes.</dd></div>
-                <div><dt>Bolsas de Alimentación</dt><dd>Programa de apoyo nutricional que contribuye al bienestar físico y rendimiento escolar de los alumnos.</dd></div>
-                <div><dt>Becas Inglés</dt><dd>Oportunidades de capacitación en el idioma inglés para fortalecer las competencias globales de los jóvenes.</dd></div>
-                <div><dt>Útiles Escolares</dt><dd>Dotación de materiales y recursos de estudio para apoyar el proceso de aprendizaje continuo.</dd></div>
-            </dl>
-        </section>
-
-        <section id="galeria" class="section">
-            <h2 class="container">Momentos INEB</h2>
-            <ul class="strip" tabindex="0" aria-label="Galería de fotos">
-                <li>
-                    <button type="button" class="photo" data-caption="Presentación Banda Escolar">
-                        <img src="img/banda1.webp" alt="Presentación Banda Escolar" width="1600" height="739" loading="lazy">
-                    </button>
-                    <p>Presentación Banda Escolar</p>
-                </li>
-                <li>
-                    <button type="button" class="photo" data-caption="Educación de Alta Calidad">
-                        <img src="img/honor.webp" alt="Educación de Alta Calidad" width="1600" height="1200" loading="lazy">
-                    </button>
-                    <p>Educación de Alta Calidad</p>
-                </li>
-                <li>
-                    <button type="button" class="photo" data-caption="Banda Escolar">
-                        <img src="img/banda2.webp" alt="Banda Escolar" width="1280" height="960" loading="lazy">
-                    </button>
-                    <p>Banda Escolar</p>
-                </li>
-                <li>
-                    <button type="button" class="photo" data-caption="Catedráticos">
-                        <img src="img/maestros.webp" alt="Catedráticos" width="1600" height="1200" loading="lazy">
-                    </button>
-                    <p>Catedráticos</p>
-                </li>
-                <li>
-                    <button type="button" class="photo" data-caption="Actividades Deportivas">
-                        <img src="img/deporte.webp" alt="Actividades Deportivas" width="1600" height="1200" loading="lazy">
-                    </button>
-                    <p>Actividades Deportivas</p>
-                </li>
-                <li>
-                    <button type="button" class="photo" data-caption="Laboratorio de Computación">
-                        <img src="img/laboratorio.webp" alt="Laboratorio de Computación" width="1050" height="1400" loading="lazy">
-                    </button>
-                    <p>Laboratorio de Computación</p>
-                </li>
-                <li>
-                    <button type="button" class="photo" data-caption="Actividades Culturales">
-                        <img src="img/reina.webp" alt="Actividades Culturales" width="1050" height="1400" loading="lazy">
-                    </button>
-                    <p>Actividades Culturales</p>
-                </li>
-                <li>
-                    <button type="button" class="photo" data-caption="Actividades de Emprendimiento">
-                        <img src="img/vilma.webp" alt="Actividades de Emprendimiento" width="1600" height="1200" loading="lazy">
-                    </button>
-                    <p>Actividades de Emprendimiento</p>
-                </li>
-            </ul>
-            <div class="strip-controls">
-                <button type="button" data-dir="-1" aria-label="Fotos anteriores"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
-                <button type="button" data-dir="1" aria-label="Fotos siguientes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+            <h2 style="margin-top: 50px;">Apoyo Académico</h2>
+            <div class="cards-grid-4">
+                <div class="card">
+                    <h3>Becas Mides</h3>
+                    <p>Apoyo e incentivos dirigidos a la permanencia y desarrollo educativo de nuestros estudiantes.</p>
+                </div>
+                <div class="card">
+                    <h3>Bolsas de Alimentación</h3>
+                    <p>Programa de apoyo nutricional que contribuye al bienestar físico y rendimiento escolar de los alumnos.</p>
+                </div>
+                <div class="card">
+                    <h3>Becas Inglés</h3>
+                    <p>Oportunidades de capacitación en el idioma inglés para fortalecer las competencias globales de los jóvenes.</p>
+                </div>
+                <div class="card">
+                    <h3>Útiles Escolares</h3>
+                    <p>Dotación de materiales y recursos de estudio para apoyar el proceso de aprendizaje continuo.</p>
+                </div>
             </div>
-            <h3 class="videos-title">Videos institucionales</h3>
-            <div class="container videos">
-                <figure>
-                    <iframe src="https://www.youtube-nocookie.com/embed/OxwNDglBw5o" title="Tarde de talentos" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-                    <figcaption>Tarde de talentos</figcaption>
-                </figure>
-                <figure>
-                    <iframe src="https://www.youtube-nocookie.com/embed/tpYsoF4cOjc" title="Actividad rally" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-                    <figcaption>Actividad rally</figcaption>
-                </figure>
-            </div>
-        </section>
 
-        <section id="donaciones" class="section container">
-            <h2>Apoya a nuestra comunidad educativa</h2>
-            <p class="lede">Tu contribución impulsa el futuro de nuestros jóvenes. Aceptamos apoyo en especie, aportes en línea y donaciones para el equipamiento y mantenimiento del INEB Centro Cajolá.</p>
-            <div class="donate">
-                <article class="card">
-                    <h3>Donaciones en especie</h3>
+        </div>
+    </section>
+
+    <section id="galeria" class="section container">
+        <h2>Galería de Fotos y Videos</h2>
+        
+        <h3 class="subsection-title">Momentos INEB</h3>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="banda1.jpg" alt="Presentación Banda Escolar" class="gallery-img" onclick="openLightbox(this.src)">
+                <p class="caption">Presentación Banda Escolar</p>
+            </div>
+            <div class="gallery-item">
+                <img src="honor.jpg" alt="Educación de Alta Calidad" class="gallery-img" onclick="openLightbox(this.src)">
+                <p class="caption">Educación de Alta Calidad</p>
+            </div>
+            <div class="gallery-item">
+                <img src="banda2.jpg" alt="Banda Escolar" class="gallery-img" onclick="openLightbox(this.src)">
+                <p class="caption">Banda Escolar</p>
+            </div>
+            <div class="gallery-item">
+                <img src="maestros.jpg" alt="Catedráticos" class="gallery-img" onclick="openLightbox(this.src)">
+                <p class="caption">Catedráticos</p>
+            </div>
+            <div class="gallery-item">
+                <img src="deporte.jpg" alt="Actividades Deportivas" class="gallery-img" onclick="openLightbox(this.src)">
+                <p class="caption">Actividades Deportivas</p>
+            </div>
+            <div class="gallery-item">
+                <img src="laboratorio.jpg" alt="Laboratorio de Computación" class="gallery-img" onclick="openLightbox(this.src)">
+                <p class="caption">Laboratorio de Computación</p>
+            </div>
+            <div class="gallery-item">
+                <img src="reina.jpg" alt="Actividades Culturales" class="gallery-img" onclick="openLightbox(this.src)">
+                <p class="caption">Actividades Culturales</p>
+            </div>
+            <div class="gallery-item">
+                <img src="vilma.jpg" alt="Actividades de Emprendimiento" class="gallery-img" onclick="openLightbox(this.src)">
+                <p class="caption">Actividades de Emprendimiento</p>
+            </div>
+        </div>
+
+        <h3 class="subsection-title video-title">Videos Institucionales</h3>
+        <div class="video-grid">
+            <div class="video-item">
+                <iframe src="https://www.youtube-nocookie.com/embed/OxwNDglBw5o" title="Video Institucional" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                <p class="caption">Tarde de talentos</p>
+            </div>
+            <div class="video-item">
+                <iframe src="https://www.youtube-nocookie.com/embed/tpYsoF4cOjc" title="Actividades Estudiantiles" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                <p class="caption">Actividad rally</p>
+            </div>
+        </div>
+    </section>
+
+   <section id="donaciones" class="section bg-light">
+        <div class="container">
+            <h2>Apoya a Nuestra Comunidad Educativa</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 30px auto; color: #555;">
+                Tu contribución impulsa el futuro de nuestros jóvenes. Aceptamos apoyo en especie, aportes en línea y donaciones para el equipamiento y mantenimiento del INEB Centro Cajolá.
+            </p>
+            
+            <div class="grid-2">
+                <div class="card" style="text-align: left; padding: 25px;">
+                    <h3 style="color: #0a192f; margin-bottom: 15px;">📦 Donaciones en Especie</h3>
                     <p>Puedes colaborar directamente entregando materiales en nuestras instalaciones:</p>
-                    <ul>
+                    <ul style="margin-left: 20px; margin-top: 10px; line-height: 1.8; color: #444;">
                         <li>Equipos de computación y tecnología.</li>
                         <li>Útiles escolares y papelería.</li>
                         <li>Material deportivo e instrumentos musicales.</li>
                         <li>Pintura y herramientas de mantenimiento.</li>
                     </ul>
-                    <a class="pill" href="https://wa.me/50249855548?text=Hola,%20quisiera%20coordinar%20una%20donaci%C3%B3n%20para%20el%20INEB%20Centro%20Cajol%C3%A1." target="_blank" rel="noopener noreferrer">Coordinar donación por WhatsApp</a>
-                </article>
-                <article class="card">
-                    <h3>Apoyo económico directo</h3>
+                </div>
+
+                <div class="card" style="text-align: left; padding: 25px;">
+                    <h3 style="color: #0a192f; margin-bottom: 15px;">🏦 Apoyo Económico Directo</h3>
                     <p>Si deseas realizar un depósito o transferencia institucional para proyectos del instituto:</p>
-                    <dl>
-                        <div><dt>Titular de la cuenta</dt><dd>INEB Centro Cajolá / Comité Escolar</dd></div>
-                        <div><dt>Banco</dt><dd>Banrural / Banco de Desarrollo</dd></div>
-                        <div><dt>Número de cuenta</dt><dd>Contactar a la dirección para la cuenta oficial.</dd></div>
-                    </dl>
-                    <a class="pill" href="https://www.paypal.com/donate?hosted_button_id=XCAGC4VF4CM9Q" target="_blank" rel="noopener noreferrer">Donar con PayPal o tarjeta</a>
-                </article>
-            </div>
-        </section>
-
-        <section id="contacto" class="section container contact">
-            <div class="contact-info">
-                <h2>Contacto e inscripciones</h2>
-                <dl>
-                    <div><dt>Dirección</dt><dd>Calle Principal Centro Cajolá</dd></div>
-                    <div><dt>Teléfono</dt><dd><a href="tel:+50243504585">+502 4350-4585</a><br><a href="tel:+50249855548">+502 4985-5548</a></dd></div>
-                    <div><dt>Correo</dt><dd><a href="mailto:Inebcajola6@gmail.com">Inebcajola6@gmail.com</a></dd></div>
-                    <div><dt>Horario de atención</dt><dd>Lunes a viernes de 13:00 a 18:00 hs.</dd></div>
-                </dl>
-            </div>
-
-            <form id="formInscripcion" class="card">
-                <fieldset>
-                    <legend>Datos del estudiante</legend>
-                    <label class="wide">Nombre completo
-                        <input type="text" name="Nombre_del_estudiante" required></label>
-                    <div class="wide">
-                        <label for="codigo">Código personal</label>
-                        <input type="text" id="codigo" name="codigo_del_estudiante" aria-describedby="codigo-ayuda" required>
-                        <p class="hint" id="codigo-ayuda">Si no sabes tu código personal, tu maestro guía o maestro de grado te lo puede proporcionar.</p>
+                    <div style="background-color: #f8f9fa; border-left: 4px solid #0a192f; padding: 12px; margin-top: 15px; border-radius: 4px;">
+                        <p style="margin: 0; font-weight: bold; color: #0a192f;">📌 Titular de la Cuenta:</p>
+                        <p style="margin: 0 0 8px 0; color: #333;">INEB Centro Cajolá / Comité Escolar</p>
+                        <p style="margin: 0; font-weight: bold; color: #0a192f;">🏦 Banco:</p>
+                        <p style="margin: 0 0 8px 0; color: #333;">Banrural / Banco de Desarrollo</p>
+                        <p style="margin: 0; font-weight: bold; color: #0a192f;">🔢 Consulta de Número de Cuenta:</p>
+                        <p style="margin: 0; color: #333;">Contactar a la dirección para la cuenta oficial.</p>
                     </div>
-                    <label>Edad
-                        <input type="text" name="Edad_del_estudiante" inputmode="numeric" required></label>
-                    <label>Fecha de nacimiento
-                        <input type="date" name="Fecha_de_nacimiento" required></label>
-                    <label class="wide">Grado a cursar
-                        <input type="text" name="Grado_a_cursar" required></label>
-                </fieldset>
-                <fieldset>
-                    <legend>Datos del encargado</legend>
-                    <label class="wide">Nombre completo del padre o tutor
-                        <input type="text" name="Nombre_encargado" required></label>
-                    <label>DPI
-                        <input type="text" name="dpi_del_encargado" inputmode="numeric" required></label>
-                    <label>Teléfono
-                        <input type="tel" name="Telefono_Encargado" required></label>
-                    <label class="wide">Lugar donde vive
-                        <textarea name="Lugar_donde_vive" rows="3" required></textarea></label>
-                </fieldset>
-                <p class="note"><strong>Nota:</strong> los expedientes se reciben de forma física en las instalaciones del centro educativo INEB Centro Cajolá.</p>
-                <button type="submit" id="btnEnviar" class="pill">Inscribirse</button>
-                <p id="mensajeEstado" role="status"></p>
-            </form>
-        </section>
-    </main>
+                </div>
+            </div>
 
-    <footer class="container">
-        <img src="img/logoineb.webp" alt="" width="72" height="72" loading="lazy">
-        <div>
-            <p>&copy; 2026 INEB Centro Cajolá. Todos los derechos reservados.</p>
-            <p>Administrador y desarrollador web: Nelson Danilo Pérez Díaz</p>
+            <div style="display: flex; justify-content: center; align-items: center; gap: 15px; flex-wrap: wrap; margin-top: 30px;">
+                <a href="https://www.paypal.com/donate?hosted_button_id=XCAGC4VF4CM9Q" 
+                   target="_blank" 
+                   rel="noopener noreferrer" 
+                   class="btn" 
+                   style="background-color: #0070ba; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; width: 320px; max-width: 100%; box-sizing: border-box; text-align: center;">
+                    Donar con PayPal o Tarjeta
+                </a>
+
+                <a href="https://wa.me/50249855548?text=Hola,%20quisiera%20coordinar%20una%20donaci%C3%B3n%20para%20el%20INEB%20Centro%20Cajol%C3%A1." 
+                   class="btn" 
+                   target="_blank" 
+                   style="background-color: #d90429; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; width: 320px; max-width: 100%; box-sizing: border-box; text-align: center;">
+                     Coordinar Donación por WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="section container">
+        <h2>Contacto e Inscripciones</h2>
+        <div class="grid-2">
+            <div class="contact-info">
+                <h3>Información de Contacto</h3>
+                <p><strong>Dirección:</strong> Calle Principal Centro Cajolá </p>
+                <p><strong>Teléfono:</strong> +502 4350-4585 / +502 4985-5548</p>
+                <p><strong>Correo:</strong> Inebcajola6@gmail.com</p>
+                <p><strong>Horario de atención:</strong> Lunes a Viernes de 13:00 a 18:00 hs.</p>
+            </div>
+            
+            <form id="formInscripcion" class="contact-form">
+                <label style="display:block; text-align:left; font-size:0.9rem; font-weight:600; margin-bottom:5px; color:#0a192f;">DATOS DEL ESTUDIANTE:</label>
+                <input type="text" name="Nombre_del_estudiante" placeholder="Nombre completo del estudiante" required>
+               <div class="input-tooltip-container">
+               <input type="text" name="codigo_del_estudiante" placeholder="Código personal" required>
+               <span class="tooltip-text">💡 Si no sabes tu código personal, tu maestro guía o maestro de grado te lo puede proporcionar.</span>
+            </div>
+                <input type="text" name="Edad_del_estudiante" placeholder="Edad del estudiante" required>
+                
+                <label style="display:block; text-align:left; font-size:0.9rem; font-weight:600; margin-bottom:5px; color:#0a192f;">Fecha de nacimiento del estudiante:</label>
+                <input type="date" name="Fecha_de_nacimiento" required>
+                <input type="text" name="Grado_a_cursar" placeholder="Grado a cursar" required>
+                
+                <label style="display:block; text-align:left; font-size:0.9rem; font-weight:600; margin-bottom:5px; color:#0a192f;">DATOS DEL ENCARGADO:</label>
+                <input type="text" name="Nombre_encargado" placeholder="Nombre completo del padre o tutor" required>
+                <input type="text" name="dpi_del_encargado" placeholder="DPI del encargado" required>
+                <input type="tel" name="Telefono_Encargado" placeholder="Teléfono del padre o Tutor" required>
+                <textarea name="Lugar_donde_vive" placeholder="Lugar donde vive..." rows="4" required></textarea>
+                
+                <div style="background-color: #f8f9fa; border-left: 4px solid #d90429; padding: 12px 15px; margin: 15px 0; text-align: left; border-radius: 4px;">
+                    <p style="color: #0a192f; font-size: 0.88rem; font-weight: bold; margin: 0; line-height: 1.4;">
+                        📌 NOTA: LOS EXPEDIENTES SE RECIBEN DE FORMA FÍSICA EN LAS INSTALACIONES DEL CENTRO EDUCATIVO INEB CENTRO CAJOLÁ.
+                    </p>
+                </div>
+                
+                <button type="submit" id="btnEnviar" class="btn">Inscribirse</button>
+                <p id="mensajeEstado" style="display: none; margin-top: 15px; padding: 10px; border-radius: 4px; text-align: center; font-weight: bold;"></p>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 INEB CENTRO CAJOLÁ. Todos los derechos reservados.</p>
+            <p style="margin-top: 8px; font-size: 0.85rem; opacity: 0.8; font-weight: 500;">
+                ADMINISTRADOR Y DESARROLLADOR WEB: NELSON DANILO PÉREZ DÍAZ
+            </p>
         </div>
     </footer>
 
-    <div class="chat">
-        <a href="https://m.me/103082308286300?text=Hola,%20quisiera%20m%C3%A1s%20informaci%C3%B3n%20sobre%20las%20inscripciones%20en%20el%20INEB%20Centro%20Cajol%C3%A1." target="_blank" rel="noopener noreferrer" aria-label="Chat en Messenger"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-        <path d="M12 2C6.477 2 2 6.145 2 11.258c0 2.91 1.455 5.518 3.734 7.214V22l3.376-1.854c.925.257 1.906.398 2.89.398 5.523 0 10-4.145 10-9.258C22 6.145 17.523 2 12 2zm1.03 12.348l-2.58-2.753-5.033 2.753 5.535-5.88 2.628 2.753 4.985-2.753-5.535 5.88z"/>
-      </svg></a>
-        <a href="https://wa.me/50249855548?text=Hola,%20quisiera%20más%20información%20sobre%20las%20inscripciones%20en%20el%20INEB%20Centro%20Cajolá." target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" fill="currentColor">
-        <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3 18.6-68.1-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18.1-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18.1-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
-      </svg></a>
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img" alt="Foto ampliada">
     </div>
 
-    <dialog id="lightbox" aria-label="Foto ampliada">
-        <img alt="">
-        <p></p>
-        <button type="button" class="pill">Cerrar</button>
-    </dialog>
-
     <script>
-        // Menú en celular
-        const toggle = document.querySelector('.menu-toggle');
-        const header = document.querySelector('.nav');
-        function setMenu(open) {
-            header.classList.toggle('open', open);
-            toggle.setAttribute('aria-expanded', open);
-            toggle.textContent = open ? 'Cerrar' : 'Menú';
+        function openLightbox(imageSrc) {
+            if (window.innerWidth <= 768) {
+                var lightbox = document.getElementById("lightbox");
+                var lightboxImg = document.getElementById("lightbox-img");
+                lightbox.style.display = "flex";
+                lightboxImg.src = imageSrc;
+            }
         }
-        toggle.addEventListener('click', () => setMenu(!header.classList.contains('open')));
-        document.getElementById('menu').addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
-        document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
 
-        // Galería
-        const strip = document.querySelector('.strip');
-        const arrows = document.querySelectorAll('.strip-controls button');
-        function updateArrows() {
-            arrows[0].disabled = strip.scrollLeft < 8;
-            arrows[1].disabled = strip.scrollLeft + strip.clientWidth > strip.scrollWidth - 8;
+        function closeLightbox() {
+            document.getElementById("lightbox").style.display = "none";
         }
-        arrows.forEach(b => b.addEventListener('click', () => strip.scrollBy({ left: b.dataset.dir * strip.clientWidth * 0.7 })));
-        strip.addEventListener('scroll', updateArrows, { passive: true });
-        window.addEventListener('resize', updateArrows);
-        updateArrows();
 
-        // Foto ampliada
-        const lightbox = document.getElementById('lightbox');
-        document.querySelectorAll('.photo').forEach(b => b.addEventListener('click', () => {
-            const img = lightbox.querySelector('img');
-            img.src = b.querySelector('img').src;
-            img.alt = b.dataset.caption;
-            lightbox.querySelector('p').textContent = b.dataset.caption;
-            lightbox.showModal();
-        }));
-        lightbox.addEventListener('click', e => { if (e.target.tagName !== 'IMG') lightbox.close(); });
+        document.addEventListener('keydown', function(event) {
+            if (event.key === "Escape") {
+                closeLightbox();
+            }
+        });
     </script>
 
     <script>
-        // Envío del formulario de inscripción
-        const scriptURL = 'https://script.google.com/macros/s/AKfycbxeApxcH4cr5iToAb8Lp5sT6lDpJn71N9EXByyq4WZgo14tIrTyqx9xjccI-aFxiHei/exec';
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbxeApxcH4cr5iToAb8Lp5sT6lDpJn71N9EXByyq4WZgo14tIrTyqx9xjccI-aFxiHei/exec'; 
+        
         const form = document.getElementById('formInscripcion');
         const btnEnviar = document.getElementById('btnEnviar');
         const mensajeEstado = document.getElementById('mensajeEstado');
 
-        function estado(tipo, texto) {
-            mensajeEstado.className = tipo;
-            mensajeEstado.textContent = texto;
-        }
-
         form.addEventListener('submit', e => {
             e.preventDefault();
+            
             btnEnviar.disabled = true;
             btnEnviar.innerText = 'Enviando...';
-            estado('info', 'Enviando información...');
+            
+            mensajeEstado.style.display = 'block';
+            mensajeEstado.style.backgroundColor = '#e9ecef';
+            mensajeEstado.style.color = '#333';
+            mensajeEstado.innerHTML = 'Enviando información...';
 
-            fetch(scriptURL, {
-                method: 'POST',
+            const formData = new FormData(form);
+            const data = new URLSearchParams(formData);
+
+            fetch(scriptURL, { 
+                method: 'POST', 
                 mode: 'no-cors',
-                headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-                body: new URLSearchParams(new FormData(form))
+                headers: {
+                    'Content-Type': 'application/x-www-form-urlencoded'
+                },
+                body: data
             })
             .then(() => {
-                estado('ok', '¡Inscripción registrada exitosamente!');
+                mensajeEstado.style.backgroundColor = '#d4edda';
+                mensajeEstado.style.color = '#155724';
+                mensajeEstado.innerHTML = '¡Inscripción registrada exitosamente!';
+                btnEnviar.disabled = false;
+                btnEnviar.innerText = 'Inscribirse';
                 form.reset();
             })
             .catch(error => {
-                estado('error', 'Ocurrió un error al enviar. Por favor intenta de nuevo.');
-                console.error('Error!', error);
-            })
-            .finally(() => {
+                mensajeEstado.style.backgroundColor = '#f8d7da';
+                mensajeEstado.style.color = '#721c24';
+                mensajeEstado.innerHTML = 'Ocurrió un error al enviar. Por favor intenta de nuevo.';
                 btnEnviar.disabled = false;
                 btnEnviar.innerText = 'Inscribirse';
+                console.error('Error!', error);
             });
         });
     </script>
+    
+    <a href="https://m.me/103082308286300?text=Hola,%20quisiera%20m%C3%A1s%20informaci%C3%B3n%20sobre%20las%20inscripciones%20en%20el%20INEB%20Centro%20Cajol%C3%A1." 
+       class="btn-messenger" 
+       target="_blank" 
+       rel="noopener noreferrer" 
+       aria-label="Chat en Messenger">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 2C6.477 2 2 6.145 2 11.258c0 2.91 1.455 5.518 3.734 7.214V22l3.376-1.854c.925.257 1.906.398 2.89.398 5.523 0 10-4.145 10-9.258C22 6.145 17.523 2 12 2zm1.03 12.348l-2.58-2.753-5.033 2.753 5.535-5.88 2.628 2.753 4.985-2.753-5.535 5.88z"/>
+      </svg>
+    </a>
+    
+    <a href="https://wa.me/50249855548?text=Hola,%20quisiera%20más%20información%20sobre%20las%20inscripciones%20en%20el%20INEB%20Centro%20Cajolá." 
+       class="whatsapp-float" 
+       target="_blank" 
+       rel="noopener noreferrer" 
+       aria-label="Contactar por WhatsApp">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" fill="currentColor">
+        <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3 18.6-68.1-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18.1-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18.1-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
+      </svg>
+    </a>
 </body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T9GWM8PD"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </html>
