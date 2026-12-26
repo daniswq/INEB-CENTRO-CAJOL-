@@ -232,6 +232,12 @@ header {
   gap: 25px;
 }
 
+.cards-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+}
+
 .card {
   background: var(--text-white);
   padding: 30px;
@@ -325,12 +331,48 @@ header {
   font-size: 1.05rem;
 }
 
+.contact-info a {
+  color: inherit;
+  white-space: nowrap;
+  text-underline-offset: 3px;
+}
+
+.contact-form .form-grupo {
+  margin: 0 0 12px;
+  color: var(--primary-blue);
+  font-size: 1.15rem;
+}
+
+.contact-form select + .form-grupo {
+  margin-top: 20px;
+}
+
+.contact-form .campo {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--primary-blue);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.contact-form select {
+  background-color: var(--text-white);
+  color: var(--text-dark);
+  font-size: 0.98rem;
+}
+
+.contact-form .privacidad {
+  margin-bottom: 18px;
+  font-size: 0.92rem;
+}
+
 .contact-info strong {
   color: var(--primary-blue);
   font-weight: 600;
 }
 
 .contact-form input, 
+.contact-form select,
 .contact-form textarea {
   width: 100%;
   max-width: 100%;
@@ -343,6 +385,7 @@ header {
 }
 
 .contact-form input:focus, 
+.contact-form select:focus,
 .contact-form textarea:focus {
   outline: none;
   border-color: var(--accent-red);
@@ -528,6 +571,16 @@ footer p {
 .input-tooltip-container input:focus ~ .tooltip-text {
   visibility: visible;
   opacity: 1;
+}
+
+/* En pantallas anchas la foto se acomoda para que se lea el letrero del edificio */
+@media (min-width: 769px) {
+  .hero {
+    padding-top: 13vw;
+    background-image: linear-gradient(rgba(10, 25, 47, 0.35), rgba(10, 25, 47, 0.8) 11vw), url('portada2.png');
+    background-size: 100% 100%, 100% auto;
+    background-position: 0 0, center -40.5vw;
+  }
 }
 
 /* ==========================================

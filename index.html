@@ -9,7 +9,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>INEB CENTRO CAJOLÁ | Bienvenidos</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=6">
     <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -224,29 +224,42 @@
             <div class="contact-info">
                 <h3>Información de Contacto</h3>
                 <p><strong>Dirección:</strong> Calle Principal Centro Cajolá </p>
-                <p><strong>Teléfono:</strong> +502 4350-4585 / +502 4985-5548</p>
-                <p><strong>Correo:</strong> Inebcajola6@gmail.com</p>
+                <p><strong>Teléfono:</strong> <a href="tel:+50243504585">+502 4350-4585</a> / <a href="tel:+50249855548">+502 4985-5548</a></p>
+                <p><strong>Correo:</strong> <a href="mailto:Inebcajola6@gmail.com">Inebcajola6@gmail.com</a></p>
                 <p><strong>Horario de atención:</strong> Lunes a Viernes de 13:00 a 18:00 hs.</p>
             </div>
             
             <form id="formInscripcion" class="contact-form">
-                <label style="display:block; text-align:left; font-size:0.9rem; font-weight:600; margin-bottom:5px; color:#0a192f;">DATOS DEL ESTUDIANTE:</label>
-                <input type="text" name="Nombre_del_estudiante" placeholder="Nombre completo del estudiante" required>
+                <h3 class="form-grupo">Datos del estudiante</h3>
+                <label class="campo" for="estNombre">Nombre completo del estudiante</label>
+                <input type="text" id="estNombre" name="Nombre_del_estudiante" required>
                <div class="input-tooltip-container">
-               <input type="text" name="codigo_del_estudiante" placeholder="Código personal" required>
+               <label class="campo" for="estCodigo">Código personal</label>
+                <input type="text" id="estCodigo" name="codigo_del_estudiante" required>
                <span class="tooltip-text">💡 Si no sabes tu código personal, tu maestro guía o maestro de grado te lo puede proporcionar.</span>
             </div>
-                <input type="text" name="Edad_del_estudiante" placeholder="Edad del estudiante" required>
+                <label class="campo" for="estEdad">Edad del estudiante</label>
+                <input type="text" id="estEdad" name="Edad_del_estudiante" inputmode="numeric" required>
                 
-                <label style="display:block; text-align:left; font-size:0.9rem; font-weight:600; margin-bottom:5px; color:#0a192f;">Fecha de nacimiento del estudiante:</label>
-                <input type="date" name="Fecha_de_nacimiento" required>
-                <input type="text" name="Grado_a_cursar" placeholder="Grado a cursar" required>
+                <label class="campo" for="estFecha">Fecha de nacimiento del estudiante</label>
+                <input type="date" id="estFecha" name="Fecha_de_nacimiento" required>
+                <label class="campo" for="estGrado">Grado a cursar</label>
+                <select id="estGrado" name="Grado_a_cursar" required>
+                    <option value="">Selecciona un grado</option>
+                    <option>Primero Básico</option>
+                    <option>Segundo Básico</option>
+                    <option>Tercero Básico</option>
+                </select>
                 
-                <label style="display:block; text-align:left; font-size:0.9rem; font-weight:600; margin-bottom:5px; color:#0a192f;">DATOS DEL ENCARGADO:</label>
-                <input type="text" name="Nombre_encargado" placeholder="Nombre completo del padre o tutor" required>
-                <input type="text" name="dpi_del_encargado" placeholder="DPI del encargado" required>
-                <input type="tel" name="Telefono_Encargado" placeholder="Teléfono del padre o Tutor" required>
-                <textarea name="Lugar_donde_vive" placeholder="Lugar donde vive..." rows="4" required></textarea>
+                <h3 class="form-grupo">Datos del encargado</h3>
+                <label class="campo" for="encNombre">Nombre completo del padre o tutor</label>
+                <input type="text" id="encNombre" name="Nombre_encargado" required>
+                <label class="campo" for="encDpi">DPI del encargado</label>
+                <input type="text" id="encDpi" name="dpi_del_encargado" inputmode="numeric" required>
+                <label class="campo" for="encTel">Teléfono del padre o tutor</label>
+                <input type="tel" id="encTel" name="Telefono_Encargado" required>
+                <label class="campo" for="encLugar">Lugar donde vive</label>
+                <textarea id="encLugar" name="Lugar_donde_vive" rows="4" required></textarea>
                 
                 <div style="background-color: #f8f9fa; border-left: 4px solid #d90429; padding: 12px 15px; margin: 15px 0; text-align: left; border-radius: 4px;">
                     <p style="color: #0a192f; font-size: 0.88rem; font-weight: bold; margin: 0; line-height: 1.4;">
@@ -254,6 +267,8 @@
                     </p>
                 </div>
                 
+                <p class="privacidad"><strong>Uso de tus datos:</strong> la información de este formulario se usa únicamente para el proceso de inscripción y solo la consulta el personal del instituto.</p>
+
                 <button type="submit" id="btnEnviar" class="btn">Inscribirse</button>
                 <p id="mensajeEstado" style="display: none; margin-top: 15px; padding: 10px; border-radius: 4px; text-align: center; font-weight: bold;"></p>
             </form>
@@ -276,12 +291,10 @@
 
     <script>
         function openLightbox(imageSrc) {
-            if (window.innerWidth <= 768) {
-                var lightbox = document.getElementById("lightbox");
-                var lightboxImg = document.getElementById("lightbox-img");
-                lightbox.style.display = "flex";
-                lightboxImg.src = imageSrc;
-            }
+            var lightbox = document.getElementById("lightbox");
+            var lightboxImg = document.getElementById("lightbox-img");
+            lightbox.style.display = "flex";
+            lightboxImg.src = imageSrc;
         }
 
         function closeLightbox() {
